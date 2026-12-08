@@ -13,10 +13,10 @@ q2 = st.selectbox("2. Which comeback are we on right now?", [
     "Select...",
     "1st",
     "4th",
-    "7th (you got it right)"
+    "7th"
 ])
 
-if ("matcha" in q1) and (q2 == "7th (you got it right)"):
+if ("matcha" in q1) and (q2 == "7th"):
     st.success("Access granted. Happy 1st, Angel.")
     st.divider()
 
