@@ -38,7 +38,7 @@ import streamlit as st
 ‎
 ‎    with tab2:
 ‎        st.subheader("Matcha Milktea Voucher")
-‎        st.info("Valid for: **1 Matcha Milktea** (On me, either delivered or when we finally hang out).")
+‎        st.info("Valid for: **1 Matcha Milktea** (On me,when we finally hang out).")
 ‎        if st.button("Claim"):
 ‎            st.toast("Screenshot this and send it to me.")
 ‎            st.write("Logged. Send the screenshot so I don't forget.")
